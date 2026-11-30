@@ -7,7 +7,7 @@
     rpcs3
     shadps4-qtlauncher
     gamescope
-    dusklight
+    #dusklight
     retroarch-full
     faugus-launcher
     wowup-cf
