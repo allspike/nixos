@@ -21,5 +21,8 @@
         ENABLE_LAYER_MESA_ANTI_LAG = "1";
       };
     };
+    extraCompatPackages = with pkgs; [
+      proton-ge-bin
+    ];
   };
 }
